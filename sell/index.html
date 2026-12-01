@@ -4,27 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#000000" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#BDB2EC" />
   <title>Thanks for scanning — Esemby Properties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --black: #000000;
+      --lavender: #BDB2EC;
+      --ink: #14121c;
       --white: #ffffff;
-      --gray-text: #aeaeb2;   /* 9.4:1 on black */
-      --gray-dim: #8e8e93;    /* 6.2:1 on black */
-      --gray-fill: #1c1c1e;
-      --gray-line: #636366;   /* 3.4:1 on black (UI component border) */
     }
 
-    html { background: var(--black); -webkit-text-size-adjust: 100%; }
+    html { background: var(--lavender); -webkit-text-size-adjust: 100%; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
-      background: var(--black);
-      color: var(--white);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--lavender);
+      color: var(--ink);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       min-height: 100vh;
@@ -42,17 +42,17 @@
     }
 
     h1 {
-      font-size: 38px;
+      font-size: 40px;
       font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
       margin-bottom: 24px;
     }
 
     .intro {
       font-size: 18px;
+      font-weight: 400;
       line-height: 1.55;
-      color: var(--white);
       margin-bottom: 40px;
     }
 
@@ -70,45 +70,43 @@
       text-decoration: none;
       -webkit-tap-highlight-color: transparent;
     }
-    .btn-call { background: var(--white); color: var(--black); border: 2px solid var(--white); }
-    .btn-text { background: var(--gray-fill); color: var(--white); border: 2px solid var(--gray-line); }
-    .btn:active { opacity: 0.8; }
-    .btn:focus-visible, .email a:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+    .btn-call { background: var(--ink); color: var(--white); }
+    .btn-text { background: var(--white); color: var(--ink); }
+    .btn:active { opacity: 0.85; }
+    .btn:focus-visible, .email a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
     .number {
-      margin-top: 28px;
+      margin-top: 32px;
       text-align: center;
-      font-size: 22px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
+      font-size: clamp(30px, 10.5vw, 44px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
     }
 
     .email {
-      margin-top: 8px;
+      margin-top: 12px;
       text-align: center;
       font-size: 15px;
-      color: var(--gray-text);
     }
     .email a {
       display: inline-block;
-      padding: 12px 4px;       /* keeps the tap target ≥ 44px tall */
-      color: var(--white);
+      padding: 12px 4px;       /* keeps the tap target >= 44px tall */
+      color: var(--ink);
       text-decoration: underline;
       text-underline-offset: 3px;
     }
 
     .signature {
-      margin-top: 32px;
+      margin-top: 28px;
       text-align: center;
       font-size: 14px;
-      color: var(--gray-text);
     }
 
     footer {
       padding: 24px;
       text-align: center;
       font-size: 13px;
-      color: var(--gray-dim);
     }
   </style>
 </head>
