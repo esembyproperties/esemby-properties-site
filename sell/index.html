@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#000000" />
+  <title>Thanks for scanning — Esemby Properties</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #000000;
+      --white: #ffffff;
+      --gray-text: #aeaeb2;   /* 9.4:1 on black */
+      --gray-dim: #8e8e93;    /* 6.2:1 on black */
+      --gray-fill: #1c1c1e;
+      --gray-line: #636366;   /* 3.4:1 on black (UI component border) */
+    }
+
+    html { background: var(--black); -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 56px 24px 40px;
+    }
+
+    h1 {
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    .intro {
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--white);
+      margin-bottom: 40px;
+    }
+
+    .actions { display: flex; flex-direction: column; gap: 16px; }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 68px;
+      border-radius: 18px;
+      font-size: 20px;
+      font-weight: 600;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn-call { background: var(--white); color: var(--black); border: 2px solid var(--white); }
+    .btn-text { background: var(--gray-fill); color: var(--white); border: 2px solid var(--gray-line); }
+    .btn:active { opacity: 0.8; }
+    .btn:focus-visible, .email a:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+
+    .number {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .email {
+      margin-top: 8px;
+      text-align: center;
+      font-size: 15px;
+      color: var(--gray-text);
+    }
+    .email a {
+      display: inline-block;
+      padding: 12px 4px;       /* keeps the tap target ≥ 44px tall */
+      color: var(--white);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .signature {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--gray-text);
+    }
+
+    footer {
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--gray-dim);
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <h1>Thanks for scanning.</h1>
+
+    <p class="intro">I'm a local Tacoma property owner looking to buy another multifamily property to hold long-term. If you'd ever consider selling, now or down the road, I'd welcome a conversation. No pressure, and I'm flexible on timing.</p>
+
+    <div class="actions">
+      <a class="btn btn-call" href="tel:+12067186631">Call Awet</a>
+      <a class="btn btn-text" href="sms:+12067186631">Text Awet</a>
+    </div>
+
+    <p class="number">206.718.6631</p>
+
+    <!--email_off-->
+    <p class="email">Prefer email? <a href="mailto:esembyproperties@gmail.com?subject=Your%20postcard">esembyproperties@gmail.com</a></p>
+    <!--/email_off-->
+
+    <p class="signature">Awet Banks-Hagos, Tacoma, WA</p>
+  </main>
+
+  <footer>&copy; 2026 Esemby Properties LLC</footer>
+
+</body>
+</html>
